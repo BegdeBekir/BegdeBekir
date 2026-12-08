@@ -167,6 +167,28 @@ SecOps panel & EDR/SOC pentest tracking dashboard.
 </tr>
 </table>
 
+### 🔥 Burp Suite extensions
+
+<sub>15 Java extensions built on the Montoya API. Each one plugs into Burp's Proxy, Scanner, context menu and its own tab, ships with self-tests and CI, and has a ready-to-load JAR in Releases.</sub>
+
+| Extension | What it finds | Area |
+| :-- | :-- | :-- |
+| [**AuthGuard**](https://github.com/BegdeBekir/AuthGuard) | Autorize-style IDOR / broken access control detection | `Access control` |
+| [**JWT-Forge**](https://github.com/BegdeBekir/JWT-Forge) | JWT editor, cracker and automatic JWT attack scanner | `Auth & tokens` |
+| [**OAuth-Auditor**](https://github.com/BegdeBekir/OAuth-Auditor) | OAuth 2.0 / OIDC misconfiguration and redirect_uri bypass tester | `Auth & tokens` |
+| [**ForbiddenBreaker**](https://github.com/BegdeBekir/ForbiddenBreaker) | 401 / 403 access-restriction bypass tester | `Access control` |
+| [**ReflectScope**](https://github.com/BegdeBekir/ReflectScope) | Context-aware reflected input & XSS surface mapper | `Injection` |
+| [**TemplateTrap**](https://github.com/BegdeBekir/TemplateTrap) | SSTI detection and template-engine fingerprinting | `Injection` |
+| [**SSRF-Hunter**](https://github.com/BegdeBekir/SSRF-Hunter) | Out-of-band SSRF & open-redirect detection with Collaborator | `Injection` |
+| [**ParamPhantom**](https://github.com/BegdeBekir/ParamPhantom) | Hidden parameter discovery & mass assignment | `Discovery` |
+| [**HeaderHavoc**](https://github.com/BegdeBekir/HeaderHavoc) | CORS misconfiguration & Host header injection scanner | `Misconfiguration` |
+| [**CachePoison-Probe**](https://github.com/BegdeBekir/CachePoison-Probe) | Web cache poisoning & web cache deception | `Misconfiguration` |
+| [**RaceForge**](https://github.com/BegdeBekir/RaceForge) | Race condition / TOCTOU tester (single-packet attack) | `Logic` |
+| [**GraphQL-Raider**](https://github.com/BegdeBekir/GraphQL-Raider) | GraphQL security testing & schema explorer | `API` |
+| [**SecretSweep**](https://github.com/BegdeBekir/SecretSweep) | Secrets, API keys & endpoint discovery in responses | `Discovery` |
+| [**TakeoverWatch**](https://github.com/BegdeBekir/TakeoverWatch) | Subdomain takeover detection (CNAME + fingerprints) | `Recon` |
+| [**UploadBreaker**](https://github.com/BegdeBekir/UploadBreaker) | File upload restriction bypass & RCE confirmation | `Injection` |
+
 ### 🧰 Open-source recon & pentest tools
 
 <p>
