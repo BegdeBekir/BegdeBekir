@@ -184,7 +184,7 @@ SecOps panel & EDR/SOC pentest tracking dashboard.
 | [**HeaderHavoc**](https://github.com/BegdeBekir/HeaderHavoc) | CORS misconfiguration & Host header injection scanner | `Misconfiguration` |
 | [**CachePoison-Probe**](https://github.com/BegdeBekir/CachePoison-Probe) | Web cache poisoning & web cache deception | `Misconfiguration` |
 | [**RaceForge**](https://github.com/BegdeBekir/RaceForge) | Race condition / TOCTOU tester (single-packet attack) | `Logic` |
-| [**GraphQL-Raider**](https://github.com/BegdeBekir/GraphQL-Raider) | GraphQL security testing & schema explorer | `API` |
+| [**GraphQL-Auditor**](https://github.com/BegdeBekir/GraphQL-Auditor) | GraphQL security testing & schema explorer | `API` |
 | [**SecretSweep**](https://github.com/BegdeBekir/SecretSweep) | Secrets, API keys & endpoint discovery in responses | `Discovery` |
 | [**TakeoverWatch**](https://github.com/BegdeBekir/TakeoverWatch) | Subdomain takeover detection (CNAME + fingerprints) | `Recon` |
 | [**UploadBreaker**](https://github.com/BegdeBekir/UploadBreaker) | File upload restriction bypass & RCE confirmation | `Injection` |
