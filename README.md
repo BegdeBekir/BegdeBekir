@@ -195,7 +195,11 @@ SecOps panel & EDR/SOC pentest tracking dashboard.
 | **Vuln Mgmt & EDR** | ![Nessus](https://img.shields.io/badge/Nessus-00C176?style=flat-square&logo=tenable&logoColor=white) ![Nexpose](https://img.shields.io/badge/Nexpose-E5682B?style=flat-square&logo=rapid7&logoColor=white) ![SentinelOne](https://img.shields.io/badge/SentinelOne-6B2FBA?style=flat-square&logo=sentinelone&logoColor=white) |
 | **Standards** | ![OWASP Top 10](https://img.shields.io/badge/OWASP_Top_10-000000?style=flat-square&logo=owasp&logoColor=white) ![OWASP API Top 10](https://img.shields.io/badge/OWASP_API_Top_10-000000?style=flat-square&logo=owasp&logoColor=white) ![PCI DSS](https://img.shields.io/badge/PCI_DSS-E63946?style=flat-square) ![ISO 27001](https://img.shields.io/badge/ISO_27001-0A66C2?style=flat-square) |
 
-<br>
+## 📊 GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=BegdeBekir&mode=weekly&theme=tokyonight&hide_border=true&background=0B0F17&ring=E63946&fire=E63946&currStreakLabel=E63946&sideLabels=C4B5FD&dates=6B7280" alt="GitHub streak" />
+</p>
 
 <p align="center">
   <picture>
