@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Break it. Fix it. Keep it fixed.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e63946"/>
+      <stop offset="0.5" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#0b0f17"/>
+    </linearGradient>
+    <style>
+      .mono{font-family:'JetBrains Mono','Fira Code',Consolas,Menlo,monospace}
+      .c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+    </style>
+  </defs>
+  <rect width="1200" height="90" rx="18" fill="#0b0f17"/>
+  <rect y="0" width="1200" height="3" fill="url(#bg)"/>
+  <text x="600" y="54" text-anchor="middle" class="mono" font-size="18" fill="#9ca3af"><tspan fill="#e63946">$</tspan> exit <tspan fill="#4b5563">// </tspan><tspan fill="#e5e7eb">break it. fix it. keep it fixed.</tspan><tspan class="c" fill="#e63946"> █</tspan></text>
+</svg>
