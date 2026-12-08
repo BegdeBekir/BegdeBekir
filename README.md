@@ -1,76 +1,76 @@
-<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3a0ca3,100:e63946&height=220&section=header&text=Bekir%20Begde&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Offensive%20Security%20Engineer%20%E2%80%A2%20Application%2C%20API%20%26%20Mobile%20Security&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Bekir Begde" />
+  <img src="./assets/header.svg" width="100%" alt="Bekir Begde — Offensive Security Engineer" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/BegdeBekir">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=1200&color=E63946&center=true&vCenter=true&width=640&lines=Offensive+Security+Engineer+%40+Fuzul+Holding;Web+%C2%B7+Mobile+%C2%B7+API+%C2%B7+Network+%C2%B7+Active+Directory;200%2B+enterprise+systems+tested;eWPTXv2+%C2%B7+eMAPT+%C2%B7+ASCP;Break+it.+Fix+it.+Keep+it+fixed." alt="Typing intro" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=E63946&center=true&vCenter=true&width=720&lines=Web+%C2%B7+Mobile+%C2%B7+API+%C2%B7+Network+%C2%B7+Active+Directory;Red+Team+%C2%B7+OSINT+%C2%B7+Phishing+%26+Vishing+Simulations;SAST+%2F+DAST+%C2%B7+Secure+Code+Review+%C2%B7+CI%2FCD+Security+Gates;Researching+automated+JWT+security+verification" alt="Focus areas" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/bekir-begde/"><img src="https://img.shields.io/badge/LinkedIn-bekir--begde-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://twitter.com/begde_bekir"><img src="https://img.shields.io/badge/X-@begde__bekir-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:bekirbegde@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-E63946?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://dergipark.org.tr/tr/pub/cdej/article/1857240"><img src="https://img.shields.io/badge/Research-Publication-3A0CA3?style=for-the-badge&logo=bookstack&logoColor=white" alt="Publication" /></a>
+  <a href="mailto:bekirbegde@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-E63946?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://dergipark.org.tr/tr/pub/cdej/article/1857240"><img src="https://img.shields.io/badge/Research-Publication-7C3AED?style=for-the-badge&logo=bookstack&logoColor=white" alt="Publication" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/📍_Istanbul,_Turkey-161b22?style=flat-square" alt="Location" />
-  <img src="https://img.shields.io/badge/🟢_Open_to-Offensive_Security_·_Red_Team_·_Product_Security-161b22?style=flat-square" alt="Open to" />
+  <img src="https://img.shields.io/badge/📍_Istanbul,_Turkey-0d1117?style=flat-square" alt="Location" />
+  <img src="https://img.shields.io/badge/🟢_Open_to-Offensive_Security_·_Red_Team_·_Product_Security-0d1117?style=flat-square" alt="Open to" />
   <img src="https://komarev.com/ghpvc/?username=begdebekir&label=Profile%20views&color=e63946&style=flat-square" alt="Profile views" />
 </p>
 
----
+<br>
 
-## `$ whoami`
+## 🧬 About me
+
+I'm an **Offensive Security Engineer** at **Fuzul Holding**, where I own full-scope offensive security — from web, mobile and API apps to internal networks and **Active Directory**. Over 4+ years I've gone from building Python REST APIs to breaking **200+ enterprise systems**, and that developer background shapes how I work: I don't stop at the finding, I make sure **the fix ships and the bug stays fixed**.
 
 ```yaml
-name:        Bekir Begde
-role:        Offensive Security Engineer
-company:     Fuzul Holding · Istanbul, Turkey
-experience:  4+ years (backend dev → application security → offensive security)
-track:       200+ enterprise web, mobile & API systems tested
-attack_surface: [web, mobile, api, internal/external network, active_directory, red_team]
-compliance:  [PCI DSS, ISO 27001, OWASP Top 10, OWASP API Top 10]
-education:   M.Sc. Cybersecurity @ Düzce University (GPA 4.0/4.0)
-research:    Hybrid SAST + DAST verification of JWT implementations
-motto:       "Finding the bug is half the job. Making sure it stays fixed is the other half."
+role:       Offensive Security Engineer @ Fuzul Holding
+path:       backend dev  ->  appsec  ->  offensive security
+scope:      web · mobile · api · network · active directory · red team
+compliance: PCI DSS (Rubikpara) · ISO 27001 (Fzlplus)
+education:  M.Sc. Cybersecurity, Düzce University — GPA 4.0/4.0
+thesis:     hybrid SAST + DAST verification of JWT implementations
 ```
 
-## 🎯 What I Do
+<p align="center">
+  <img src="./assets/pipeline.svg" width="100%" alt="Methodology: Recon → Exploit → Report → Fix review → Detect as code → Stays fixed" />
+</p>
+
+## 🎯 What I do
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### 🗡️ Offense
+#### 🗡️ Offense
 - Web, mobile & API pentesting
-- Internal / external network & **Active Directory**
-- Red Team ops, OSINT, phishing & vishing simulations
+- Internal / external network & **AD**
+- Red Team ops, OSINT
+- Phishing & vishing simulations
 - DoS/DDoS resilience testing
 - WAF / filter evasion
 
 </td>
 <td width="33%" valign="top">
 
-### 🛡️ Shift-Left (SSDLC)
-- Threat modeling & secure code review
+#### 🛡️ Shift-left (SSDLC)
+- Threat modeling
+- Secure code review of fix commits
 - SAST · secrets · IaC gates in CI/CD
-  <sub>(Semgrep, Gitleaks, Checkov)</sub>
-- Container scanning & SBOM
-  <sub>(Trivy, Grype, Syft)</sub>
+- Container scanning & SBOMs
 - Findings → custom **Nuclei** templates & **Semgrep** rules
 
 </td>
 <td width="33%" valign="top">
 
-### 📋 Compliance & Ops
-- **PCI DSS** pentesting (Rubikpara)
-- **ISO 27001** offensive processes (Fzlplus)
-- Vuln management: Nessus, Nexpose
-- SentinelOne EDR, CTI / IOC tracking
+#### 📋 Compliance & ops
+- **PCI DSS** penetration testing
+- **ISO 27001** offensive processes
+- Vulnerability management
+- SentinelOne EDR administration
+- CTI / IOC tracking
 - Audit-ready technical evidence
 
 </td>
@@ -79,18 +79,30 @@ motto:       "Finding the bug is half the job. Making sure it stays fixed is the
 
 ## 💼 Experience
 
-| Period | Role | Company |
-| :-- | :-- | :-- |
-| **Mar 2026 – Present** | Cyber Security Specialist / Offensive Cybersecurity Specialist | **Fuzul Holding** · Istanbul |
-| Jul 2023 – Mar 2026 | Application Security Specialist | PRIVIA Security · Remote |
-| Feb 2023 – Jun 2023 | Jr. Web Penetration Tester (Intern) | Swordsec · Remote |
-| Jan 2021 – Sep 2021 | Backend Developer (Python, REST APIs) | Yönetimcell Inf. Tech. |
+<table>
+<tr>
+<td valign="top" width="26%"><b>Mar 2026 – Present</b></td>
+<td valign="top"><b>Cyber Security Specialist / Offensive Cybersecurity Specialist</b> · <b>Fuzul Holding</b><br><sub>Full-scope pentesting across web, mobile, API, network & AD · PCI DSS & ISO 27001 · Red Team, OSINT, phishing/vishing · DevSecOps pipelines</sub></td>
+</tr>
+<tr>
+<td valign="top">Jul 2023 – Mar 2026</td>
+<td valign="top"><b>Application Security Specialist</b> · PRIVIA Security<br><sub>200+ enterprise web, mobile & API pentests · OWASP Top 10 / API Top 10 · root-cause analysis & remediation guidance</sub></td>
+</tr>
+<tr>
+<td valign="top">Feb 2023 – Jun 2023</td>
+<td valign="top"><b>Jr. Web Penetration Tester (Intern)</b> · Swordsec<br><sub>Web app assessments, security tooling pipelines, CTF-based attack scenarios</sub></td>
+</tr>
+<tr>
+<td valign="top">Jan 2021 – Sep 2021</td>
+<td valign="top"><b>Backend Developer</b> · Yönetimcell Inf. Tech.<br><sub>Python REST APIs, MySQL / MSSQL, third-party integrations</sub></td>
+</tr>
+</table>
 
 ## 🏅 Certifications
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/eWPTXv2-Web_App_Pentester_eXtreme-E63946?style=for-the-badge&logo=hackthebox&logoColor=white" alt="eWPTXv2" />
-  <img src="https://img.shields.io/badge/eMAPT-Mobile_App_Pentester-3A0CA3?style=for-the-badge&logo=android&logoColor=white" alt="eMAPT" />
+  <img src="https://img.shields.io/badge/eMAPT-Mobile_App_Pentester-7C3AED?style=for-the-badge&logo=android&logoColor=white" alt="eMAPT" />
   <img src="https://img.shields.io/badge/ASCP-API_Security_Certified_Professional-0A66C2?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="ASCP" />
 </p>
 
@@ -98,58 +110,92 @@ motto:       "Finding the bug is half the job. Making sure it stays fixed is the
 <summary><b>More training & certificates</b></summary>
 <br>
 
-- Penetration Testing Specialist Training Program · BGA Cyber Security
-- Cisco CCNAv7: Enterprise Networking, Security & Automation
-- Cisco CCNAv7: Switching, Routing & Wireless Essentials
-- Cisco CCNAv7: Introduction to Networks
-- Ethical Hacking Essentials (EHE) · EC-Council CodeRed
-- SQL Injection Attacks · EC-Council CodeRed
+| Certificate | Issuer | Date |
+| :-- | :-- | :-- |
+| Penetration Testing Specialist Training Program | BGA Cyber Security | Jul 2023 |
+| CCNAv7: Enterprise Networking, Security & Automation | Cisco Networking Academy | Jun 2023 |
+| Ethical Hacking Essentials (EHE) | EC-Council CodeRed | Apr 2023 |
+| CCNAv7: Switching, Routing & Wireless Essentials | Cisco Networking Academy | Jan 2023 |
+| SQL Injection Attacks | EC-Council CodeRed | Jan 2023 |
+| CCNAv7: Introduction to Networks | Cisco Networking Academy | Apr 2022 |
 
 </details>
 
-## 📚 Research
+## 🚀 Featured work
 
-> **LLM-Supported Phishing Email Analysis** — *Siber Güvenlik ve Dijital Ekonomi (CDEJ)*, Vol. 2, No. 1, Dec 2026 · sole author
-> Evaluates LLMs for phishing email analysis: detection performance and **prompt-injection robustness**.
-> [📄 Read the article](https://dergipark.org.tr/tr/pub/cdej/article/1857240)
+<table>
+<tr>
+<td width="33%" valign="top">
 
-## 🚀 Projects
+#### 🔐 JWT Security Analyzer
+<sub>M.Sc. thesis · in development</sub>
 
-| Project | What it is | Stack |
-| :-- | :-- | :-- |
-| 🔐 **JWT Security Analyzer** <br><sub>M.Sc. thesis · in development</sub> | Hybrid SAST + DAST framework: statically flags insecure JWT handling (signature verification, `alg` choice, secret strength, claim validation) and dynamically confirms exploitability against running APIs. CI/CD-ready. | Python |
-| 🧭 **SkipVita** <br><sub>Founder · pre-launch</sub> | Full-stack reverse recruitment platform. | FastAPI · Next.js · PostgreSQL (pgvector) · ARQ/Redis · S3/MinIO |
-| 🛰️ **NEXUS v7.0** <br><sub>private</sub> | SecOps management panel & EDR/SOC pentest tracking dashboard. | FastAPI · Docker · Next.js |
+Hybrid **SAST + DAST** framework: statically flags insecure JWT handling (signature verification, `alg` choice, secret strength, claim validation) and dynamically **confirms exploitability** against running APIs. Built to plug into CI/CD.
+
+`Python` `SAST` `DAST` `CI/CD`
+
+</td>
+<td width="33%" valign="top">
+
+#### 📄 LLM-Supported Phishing Email Analysis
+<sub>Research article · sole author · CDEJ, Dec 2026</sub>
+
+Evaluates LLMs for phishing email analysis: detection performance and **prompt-injection robustness**.
+
+[**Read the article →**](https://dergipark.org.tr/tr/pub/cdej/article/1857240)
+
+`LLM` `Phishing` `Prompt Injection`
+
+</td>
+<td width="33%" valign="top">
+
+#### 🧭 SkipVita
+<sub>Founder & developer · pre-launch</sub>
+
+Full-stack reverse recruitment platform.
+
+`FastAPI` `Next.js` `PostgreSQL + pgvector` `ARQ / Redis` `S3 / MinIO`
+
+#### 🛰️ NEXUS v7.0
+<sub>Private · personal use</sub>
+
+SecOps panel & EDR/SOC pentest tracking dashboard.
+
+`FastAPI` `Docker` `Next.js`
+
+</td>
+</tr>
+</table>
 
 ### 🧰 Open-source recon & pentest tools
 
-| Tool | Purpose |
-| :-- | :-- |
-| [Host-Header-Injection](https://github.com/BegdeBekir/Host-Header-Injection) | Detect host header injection vulnerabilities |
-| [CORS-Misconfiguration-Finder](https://github.com/BegdeBekir/CORS-Misconfiguration-Finder) | Find exploitable CORS misconfigurations |
-| [Subdomain-Takeover-Detector](https://github.com/BegdeBekir/Subdomain-Takeover-Detector) | Spot dangling DNS records & takeover candidates |
-| [Hidden-Field-Enum](https://github.com/BegdeBekir/Hidden-Field-Enum) | Enumerate hidden form fields for tampering tests |
-| [URL-Harmonizer](https://github.com/BegdeBekir/URL-Harmonizer) | Normalize targets into `http://` + `https://` lists |
-| [Network_Scanner](https://github.com/BegdeBekir/Network_Scanner) · [DHCP_SPOOFING](https://github.com/BegdeBekir/DHCP_SPOOFING) · [mac_changer](https://github.com/BegdeBekir/mac_changer) | Network-layer lab tooling |
+<p>
+  <a href="https://github.com/BegdeBekir/Host-Header-Injection"><img src="https://img.shields.io/badge/Host--Header--Injection-detect_host_header_injection-161b22?style=flat-square&logo=python&logoColor=FFD43B&labelColor=E63946" alt="Host-Header-Injection" /></a>
+  <a href="https://github.com/BegdeBekir/CORS-Misconfiguration-Finder"><img src="https://img.shields.io/badge/CORS--Misconfiguration--Finder-exploitable_CORS_configs-161b22?style=flat-square&logo=python&logoColor=FFD43B&labelColor=E63946" alt="CORS-Misconfiguration-Finder" /></a>
+  <a href="https://github.com/BegdeBekir/Subdomain-Takeover-Detector"><img src="https://img.shields.io/badge/Subdomain--Takeover--Detector-dangling_DNS_records-161b22?style=flat-square&logo=python&logoColor=FFD43B&labelColor=E63946" alt="Subdomain-Takeover-Detector" /></a>
+  <a href="https://github.com/BegdeBekir/Hidden-Field-Enum"><img src="https://img.shields.io/badge/Hidden--Field--Enum-hidden_form_field_tampering-161b22?style=flat-square&logo=python&logoColor=FFD43B&labelColor=7C3AED" alt="Hidden-Field-Enum" /></a>
+  <a href="https://github.com/BegdeBekir/URL-Harmonizer"><img src="https://img.shields.io/badge/URL--Harmonizer-normalize_http%2Fhttps_targets-161b22?style=flat-square&logo=python&logoColor=FFD43B&labelColor=7C3AED" alt="URL-Harmonizer" /></a>
+  <a href="https://github.com/BegdeBekir/Network_Scanner"><img src="https://img.shields.io/badge/Network__Scanner-ARP_network_discovery-161b22?style=flat-square&logo=python&logoColor=FFD43B&labelColor=0A66C2" alt="Network_Scanner" /></a>
+  <a href="https://github.com/BegdeBekir/DHCP_SPOOFING"><img src="https://img.shields.io/badge/DHCP__SPOOFING-random_MAC_for_DHCP_spoofing-161b22?style=flat-square&logo=python&logoColor=FFD43B&labelColor=0A66C2" alt="DHCP_SPOOFING" /></a>
+  <a href="https://github.com/BegdeBekir/mac_changer"><img src="https://img.shields.io/badge/mac__changer-MAC_address_spoofing-161b22?style=flat-square&logo=python&logoColor=FFD43B&labelColor=0A66C2" alt="mac_changer" /></a>
+</p>
 
 ## ⚔️ Arsenal
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,js,nextjs,cs,postgres,mysql,redis,docker,linux,kali,bash,git,githubactions&perline=14" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,js,nextjs,postgres,mysql,redis,docker,linux,kali,bash,git,githubactions&perline=13" alt="Tech stack" />
 </p>
 
 | Area | Tools |
 | :-- | :-- |
-| **Pentest & Red Team** | ![Burp Suite](https://img.shields.io/badge/Burp_Suite_Pro-FF6633?style=flat-square&logo=burpsuite&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=flat-square) ![SQLMap](https://img.shields.io/badge/SQLMap-B31217?style=flat-square) ![Nuclei](https://img.shields.io/badge/Nuclei-233446?style=flat-square) ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white) ![NetExec](https://img.shields.io/badge/NetExec-1C1C1C?style=flat-square) ![Impacket](https://img.shields.io/badge/Impacket-444444?style=flat-square) ![BloodHound](https://img.shields.io/badge/BloodHound-B31217?style=flat-square) ![Certipy](https://img.shields.io/badge/Certipy-3A0CA3?style=flat-square) |
-| **Mobile** | ![Frida](https://img.shields.io/badge/Frida-EF6456?style=flat-square) ![Objection](https://img.shields.io/badge/Objection-444444?style=flat-square) ![MobSF](https://img.shields.io/badge/MobSF-2B6CB0?style=flat-square) ![Android](https://img.shields.io/badge/APK_Reversing-3DDC84?style=flat-square&logo=android&logoColor=white) ![SSL Pinning](https://img.shields.io/badge/SSL_Pinning_Bypass-161b22?style=flat-square) |
+| **Pentest & Red Team** | ![Burp Suite](https://img.shields.io/badge/Burp_Suite_Pro-FF6633?style=flat-square&logo=burpsuite&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=flat-square) ![SQLMap](https://img.shields.io/badge/SQLMap-B31217?style=flat-square) ![Nuclei](https://img.shields.io/badge/Nuclei-233446?style=flat-square) ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white) |
+| **Active Directory** | ![NetExec](https://img.shields.io/badge/NetExec-1C1C1C?style=flat-square) ![Impacket](https://img.shields.io/badge/Impacket-444444?style=flat-square) ![BloodHound](https://img.shields.io/badge/BloodHound-B31217?style=flat-square) ![Certipy](https://img.shields.io/badge/Certipy-7C3AED?style=flat-square) ![Coercer](https://img.shields.io/badge/Coercer-233446?style=flat-square) ![ldapdomaindump](https://img.shields.io/badge/ldapdomaindump-444444?style=flat-square) |
+| **Mobile** | ![Frida](https://img.shields.io/badge/Frida-EF6456?style=flat-square) ![Objection](https://img.shields.io/badge/Objection-444444?style=flat-square) ![MobSF](https://img.shields.io/badge/MobSF-2B6CB0?style=flat-square) ![APK Reversing](https://img.shields.io/badge/APK_Reversing-3DDC84?style=flat-square&logo=android&logoColor=white) ![SSL Pinning Bypass](https://img.shields.io/badge/SSL_Pinning_Bypass-161b22?style=flat-square) |
 | **DevSecOps** | ![Semgrep](https://img.shields.io/badge/Semgrep-1B2F3A?style=flat-square&logo=semgrep&logoColor=white) ![Gitleaks](https://img.shields.io/badge/Gitleaks-B31217?style=flat-square) ![Checkov](https://img.shields.io/badge/Checkov-6A3FB5?style=flat-square) ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=trivy&logoColor=white) ![Grype](https://img.shields.io/badge/Grype-0B5394?style=flat-square) ![Syft](https://img.shields.io/badge/Syft_SBOM-2E7D32?style=flat-square) |
 | **Vuln Mgmt & EDR** | ![Nessus](https://img.shields.io/badge/Nessus-00C176?style=flat-square&logo=tenable&logoColor=white) ![Nexpose](https://img.shields.io/badge/Nexpose-E5682B?style=flat-square&logo=rapid7&logoColor=white) ![SentinelOne](https://img.shields.io/badge/SentinelOne-6B2FBA?style=flat-square&logo=sentinelone&logoColor=white) |
+| **Standards** | ![OWASP Top 10](https://img.shields.io/badge/OWASP_Top_10-000000?style=flat-square&logo=owasp&logoColor=white) ![OWASP API Top 10](https://img.shields.io/badge/OWASP_API_Top_10-000000?style=flat-square&logo=owasp&logoColor=white) ![PCI DSS](https://img.shields.io/badge/PCI_DSS-E63946?style=flat-square) ![ISO 27001](https://img.shields.io/badge/ISO_27001-0A66C2?style=flat-square) |
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=BegdeBekir&theme=tokyonight&hide_border=true&ring=E63946&fire=E63946&currStreakLabel=E63946" alt="GitHub streak" />
-</p>
+<br>
 
 <p align="center">
   <picture>
@@ -160,5 +206,5 @@ motto:       "Finding the bug is half the job. Making sure it stays fixed is the
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e63946,50:3a0ca3,100:0d1117&height=120&section=footer" width="100%" alt="" />
+  <img src="./assets/footer.svg" width="100%" alt="Break it. Fix it. Keep it fixed." />
 </p>
