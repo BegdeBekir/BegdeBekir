@@ -47,6 +47,7 @@ thesis:     hybrid SAST + DAST verification of JWT implementations
 #### 🗡️ Offense
 - Web, mobile & API pentesting
 - Internal / external network & **AD**
+- Wi-Fi & BLE assessments
 - Red Team ops, OSINT
 - Phishing & vishing simulations
 - DoS/DDoS resilience testing
@@ -188,6 +189,34 @@ SecOps panel & EDR/SOC pentest tracking dashboard.
 | [**SecretSweep**](https://github.com/BegdeBekir/SecretSweep) | Secrets, API keys & endpoint discovery in responses | `Discovery` |
 | [**TakeoverWatch**](https://github.com/BegdeBekir/TakeoverWatch) | Subdomain takeover detection (CNAME + fingerprints) | `Recon` |
 | [**UploadBreaker**](https://github.com/BegdeBekir/UploadBreaker) | File upload restriction bypass & RCE confirmation | `Injection` |
+
+### 🕸️ Internal network, Active Directory & Wi-Fi pentest toolkit
+
+<sub>83 read-only Python tools, one repository each — one job per tool, one JSON format chained with <code>--from</code>, findings with severity, evidence and remediation. <b>PentestRunner</b> runs them in pentest order with one command and <b>FindingsCorrelate</b> turns the results into attack chains. Detection only: no exploitation, relaying, poisoning, cracking or brute force. Every repo has tests, CI and a v1.0.0 wheel; tested against a Samba AD / service lab, Windows 11 and a virtual radio lab.</sub>
+
+<p>
+  <a href="https://github.com/BegdeBekir/PentestToolkit"><img src="https://img.shields.io/badge/Hub-PentestToolkit-E63946?style=for-the-badge&logo=github&logoColor=white" alt="PentestToolkit hub" /></a>
+  <a href="https://github.com/BegdeBekir/PentestToolkit/blob/main/INTERNAL_PENTEST_USAGE.md"><img src="https://img.shields.io/badge/Guide-Internal_pentest_usage-7C3AED?style=for-the-badge&logo=bookstack&logoColor=white" alt="Internal pentest usage" /></a>
+  <a href="https://github.com/BegdeBekir/PentestToolkit/blob/main/WIFI_USAGE.md"><img src="https://img.shields.io/badge/Guide-Wi--Fi_usage-0A66C2?style=for-the-badge&logo=wifi&logoColor=white" alt="Wi-Fi usage" /></a>
+  <img src="https://img.shields.io/badge/tools-83-161b22?style=for-the-badge&logo=python&logoColor=FFD43B" alt="83 tools" />
+</p>
+
+<sub>The guides walk through an internal and a wireless assessment step by step — and at every step name the active techniques the toolkit leaves out on purpose, with the tools that do them.</sub>
+
+| Area | Tools |
+| :-- | :-- |
+| **Orchestration** | [PentestRunner](https://github.com/BegdeBekir/PentestRunner) · [FindingsCorrelate](https://github.com/BegdeBekir/FindingsCorrelate) |
+| **Passive listening** | [CleartextSniff](https://github.com/BegdeBekir/CleartextSniff) · [L2Audit](https://github.com/BegdeBekir/L2Audit) · [NACAudit](https://github.com/BegdeBekir/NACAudit) · [DHCPAudit](https://github.com/BegdeBekir/DHCPAudit) · [IPv6Audit](https://github.com/BegdeBekir/IPv6Audit) · [InfraAudit](https://github.com/BegdeBekir/InfraAudit) · [NameResAudit](https://github.com/BegdeBekir/NameResAudit) |
+| **Discovery & segmentation** | [HostSweep](https://github.com/BegdeBekir/HostSweep) · [PortProbe](https://github.com/BegdeBekir/PortProbe) · [SegmentCheck](https://github.com/BegdeBekir/SegmentCheck) |
+| **Vulnerabilities & legacy** | [VersionHunter](https://github.com/BegdeBekir/VersionHunter) · [LegacyWindows](https://github.com/BegdeBekir/LegacyWindows) · [SMBVulnCheck](https://github.com/BegdeBekir/SMBVulnCheck) · [ZeroLogonCheck](https://github.com/BegdeBekir/ZeroLogonCheck) · [DCVulnCheck](https://github.com/BegdeBekir/DCVulnCheck) · [TLSAudit](https://github.com/BegdeBekir/TLSAudit) · [SSHAudit](https://github.com/BegdeBekir/SSHAudit) · [RDPAudit](https://github.com/BegdeBekir/RDPAudit) · [WinRMAudit](https://github.com/BegdeBekir/WinRMAudit) |
+| **AD — no credentials** | [SMBAudit](https://github.com/BegdeBekir/SMBAudit) · [UserEnum](https://github.com/BegdeBekir/UserEnum) · [LDAPAudit](https://github.com/BegdeBekir/LDAPAudit) · [RPCMap](https://github.com/BegdeBekir/RPCMap) · [ShareSecrets](https://github.com/BegdeBekir/ShareSecrets) · [GPPHunter](https://github.com/BegdeBekir/GPPHunter) · [Pre2kAudit](https://github.com/BegdeBekir/Pre2kAudit) |
+| **AD — with an account** | [ADPosture](https://github.com/BegdeBekir/ADPosture) · [KerberosAudit](https://github.com/BegdeBekir/KerberosAudit) · [DelegationAudit](https://github.com/BegdeBekir/DelegationAudit) · [ADCSAudit](https://github.com/BegdeBekir/ADCSAudit) · [LAPSAudit](https://github.com/BegdeBekir/LAPSAudit) · [MAQCheck](https://github.com/BegdeBekir/MAQCheck) · [ACLAudit](https://github.com/BegdeBekir/ACLAudit) · [TrustAudit](https://github.com/BegdeBekir/TrustAudit) · [ADIDNSAudit](https://github.com/BegdeBekir/ADIDNSAudit) · [SCCMAudit](https://github.com/BegdeBekir/SCCMAudit) · [HybridIdentityAudit](https://github.com/BegdeBekir/HybridIdentityAudit) |
+| **Relay & coercion surface** | [RelaySurface](https://github.com/BegdeBekir/RelaySurface) · [CoercionSurface](https://github.com/BegdeBekir/CoercionSurface) · [WPADCheck](https://github.com/BegdeBekir/WPADCheck) · [WSUSAudit](https://github.com/BegdeBekir/WSUSAudit) |
+| **Credentialed host review** | [HostConfigAudit](https://github.com/BegdeBekir/HostConfigAudit) · [LinuxAudit](https://github.com/BegdeBekir/LinuxAudit) |
+| **Infrastructure, apps & devices** | [SNMPAudit](https://github.com/BegdeBekir/SNMPAudit) · [IPMIAudit](https://github.com/BegdeBekir/IPMIAudit) · [PrinterAudit](https://github.com/BegdeBekir/PrinterAudit) · [DNSAudit](https://github.com/BegdeBekir/DNSAudit) · [NTPAudit](https://github.com/BegdeBekir/NTPAudit) · [SMTPAudit](https://github.com/BegdeBekir/SMTPAudit) · [FTPAudit](https://github.com/BegdeBekir/FTPAudit) · [NFSAudit](https://github.com/BegdeBekir/NFSAudit) · [CleartextAudit](https://github.com/BegdeBekir/CleartextAudit) · [RemoteAccessAudit](https://github.com/BegdeBekir/RemoteAccessAudit) · [DBExposure](https://github.com/BegdeBekir/DBExposure) · [DevOpsExposure](https://github.com/BegdeBekir/DevOpsExposure) · [MiddlewareExposure](https://github.com/BegdeBekir/MiddlewareExposure) · [WebInventory](https://github.com/BegdeBekir/WebInventory) · [PanelHunter](https://github.com/BegdeBekir/PanelHunter) · [ExchangeAudit](https://github.com/BegdeBekir/ExchangeAudit) · [VirtAudit](https://github.com/BegdeBekir/VirtAudit) · [BackupExposure](https://github.com/BegdeBekir/BackupExposure) · [StorageAudit](https://github.com/BegdeBekir/StorageAudit) · [CameraAudit](https://github.com/BegdeBekir/CameraAudit) · [ICSAudit](https://github.com/BegdeBekir/ICSAudit) · [VoIPAudit](https://github.com/BegdeBekir/VoIPAudit) · [ConfigAudit](https://github.com/BegdeBekir/ConfigAudit) · [DefaultLogin](https://github.com/BegdeBekir/DefaultLogin) |
+| **Guest network** | [GuestNetAudit](https://github.com/BegdeBekir/GuestNetAudit) |
+| **Wi-Fi** | [WiFiSurvey](https://github.com/BegdeBekir/WiFiSurvey) · [WiFiCrypto](https://github.com/BegdeBekir/WiFiCrypto) · [WPSAudit](https://github.com/BegdeBekir/WPSAudit) · [EnterpriseWiFiAudit](https://github.com/BegdeBekir/EnterpriseWiFiAudit) · [RogueAPDetect](https://github.com/BegdeBekir/RogueAPDetect) · [WiFiPolicy](https://github.com/BegdeBekir/WiFiPolicy) · [WiFiBaseline](https://github.com/BegdeBekir/WiFiBaseline) · [WiFiMap](https://github.com/BegdeBekir/WiFiMap) · [ClientProbeAudit](https://github.com/BegdeBekir/ClientProbeAudit) · [WLANProfileAudit](https://github.com/BegdeBekir/WLANProfileAudit) · [WiFiAttackDetect](https://github.com/BegdeBekir/WiFiAttackDetect) · [WiFiTimeline](https://github.com/BegdeBekir/WiFiTimeline) |
+| **Bluetooth LE** | [BLEAudit](https://github.com/BegdeBekir/BLEAudit) |
 
 ### 🧰 Open-source recon & pentest tools
 
