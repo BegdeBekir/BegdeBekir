@@ -204,7 +204,7 @@ SecOps panel & EDR/SOC pentest tracking dashboard.
 <sub>Read-only Python tools, one repository each: one job per tool, one JSON format chained with <code>--from</code>, findings with severity, evidence and remediation. Detection only — no exploitation, relaying, poisoning, cracking or brute force. Every repo has tests, CI and a v1.0.0 wheel; tested against a Samba AD / service lab and Windows 11.</sub>
 
 <p>
-  <a href="https://github.com/BegdeBekir/PentestToolkit"><img src="https://img.shields.io/badge/Hub-PentestToolkit_·_92_tools-E63946?style=for-the-badge&logo=github&logoColor=white" alt="PentestToolkit hub" /></a>
+  <a href="https://github.com/BegdeBekir/PentestToolkit"><img src="https://img.shields.io/badge/Repository-PentestToolkit_·_92_tools-E63946?style=for-the-badge&logo=github&logoColor=white" alt="PentestToolkit hub" /></a>
   <a href="https://github.com/BegdeBekir/PentestToolkit/blob/main/INTERNAL_PENTEST_USAGE.md"><img src="https://img.shields.io/badge/Guide-Internal_pentest_usage-7C3AED?style=for-the-badge&logo=bookstack&logoColor=white" alt="Internal pentest usage" /></a>
   <a href="https://github.com/BegdeBekir/PentestToolkit/blob/main/WIFI_USAGE.md"><img src="https://img.shields.io/badge/Guide-Wi--Fi_usage-0A66C2?style=for-the-badge&logo=wifi&logoColor=white" alt="Wi-Fi usage" /></a>
   <a href="https://github.com/BegdeBekir/PentestToolkit/blob/main/WEB_USAGE.md"><img src="https://img.shields.io/badge/Guide-Recon_%26_web_usage-2E7D32?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Recon & web usage" /></a>
@@ -212,16 +212,16 @@ SecOps panel & EDR/SOC pentest tracking dashboard.
 
 | Tool | What it does | Area |
 | :-- | :-- | :-- |
-| [**PentestRunner**](https://github.com/BegdeBekir/PentestRunner) | Runs the whole toolkit in pentest order with one command — internal, Wi-Fi, recon and web | `Orchestration` |
-| [**FindingsCorrelate**](https://github.com/BegdeBekir/FindingsCorrelate) | Turns all findings into attack chains and per-host risk scores | `Correlation` |
-| [**ADCSAudit**](https://github.com/BegdeBekir/ADCSAudit) | AD CS templates and CA settings — ESC1 to ESC16 | `AD` |
-| [**ACLAudit**](https://github.com/BegdeBekir/ACLAudit) | Dangerous AD permissions: DCSync, GenericAll, WriteDACL, owners | `AD` |
-| [**KerberosAudit**](https://github.com/BegdeBekir/KerberosAudit) | AS-REP roastable / Kerberoastable accounts, weak encryption | `AD` |
-| [**DelegationAudit**](https://github.com/BegdeBekir/DelegationAudit) | Unconstrained, constrained and resource-based delegation | `AD` |
-| [**RelaySurface**](https://github.com/BegdeBekir/RelaySurface) | NTLM relay targets: SMB / LDAP signing, channel binding, EPA | `Relay` |
-| [**CoercionSurface**](https://github.com/BegdeBekir/CoercionSurface) | PrinterBug, PetitPotam, DFSCoerce — detected, never triggered | `Relay` |
-| [**ShareSecrets**](https://github.com/BegdeBekir/ShareSecrets) | Passwords, keys and configs in readable SMB shares | `Exposure` |
-| [**HostConfigAudit**](https://github.com/BegdeBekir/HostConfigAudit) | Credentialed Windows host review: WDigest, LSA, NTLMv1, local admins | `Hosts` |
+| [**PentestRunner**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/PentestRunner) | Runs the whole toolkit in pentest order with one command — internal, Wi-Fi, recon and web | `Orchestration` |
+| [**FindingsCorrelate**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/FindingsCorrelate) | Turns all findings into attack chains and per-host risk scores | `Correlation` |
+| [**ADCSAudit**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/ADCSAudit) | AD CS templates and CA settings — ESC1 to ESC16 | `AD` |
+| [**ACLAudit**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/ACLAudit) | Dangerous AD permissions: DCSync, GenericAll, WriteDACL, owners | `AD` |
+| [**KerberosAudit**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/KerberosAudit) | AS-REP roastable / Kerberoastable accounts, weak encryption | `AD` |
+| [**DelegationAudit**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/DelegationAudit) | Unconstrained, constrained and resource-based delegation | `AD` |
+| [**RelaySurface**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/RelaySurface) | NTLM relay targets: SMB / LDAP signing, channel binding, EPA | `Relay` |
+| [**CoercionSurface**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/CoercionSurface) | PrinterBug, PetitPotam, DFSCoerce — detected, never triggered | `Relay` |
+| [**ShareSecrets**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/ShareSecrets) | Passwords, keys and configs in readable SMB shares | `Exposure` |
+| [**HostConfigAudit**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/HostConfigAudit) | Credentialed Windows host review: WDigest, LSA, NTLMv1, local admins | `Hosts` |
 
 <sub>**+ 60 more** — SMB, LDAP, LAPS, GPP, trusts, SCCM, Entra Connect, Linux hosts, segmentation, IPv6 / WPAD / LLMNR, TLS / SSH / RDP, databases, DevOps, hypervisors, backups, ICS… → [full list](https://github.com/BegdeBekir/PentestToolkit#internal-network-and-active-directory) · [usage guide with the steps left to other tools](https://github.com/BegdeBekir/PentestToolkit/blob/main/INTERNAL_PENTEST_USAGE.md)</sub>
 
@@ -231,12 +231,12 @@ SecOps panel & EDR/SOC pentest tracking dashboard.
 
 | Tool | What it does | Area |
 | :-- | :-- | :-- |
-| [**WiFiSurvey**](https://github.com/BegdeBekir/WiFiSurvey) | Every AP and client in range — security, WPS, vendor, signal; one capture for the rest | `Survey` |
-| [**WiFiCrypto**](https://github.com/BegdeBekir/WiFiCrypto) | Open / WEP / TKIP, PSK, PMF, WPA3 transition, SAE without H2E, Passpoint | `Encryption` |
-| [**EnterpriseWiFiAudit**](https://github.com/BegdeBekir/EnterpriseWiFiAudit) | 802.1X: cleartext identities, weak EAP, the RADIUS certificate | `802.1X` |
-| [**RogueAPDetect**](https://github.com/BegdeBekir/RogueAPDetect) | Evil twins, karma responders and unregistered APs announcing your SSIDs | `Rogue AP` |
-| [**WLANProfileAudit**](https://github.com/BegdeBekir/WLANProfileAudit) | Client profiles that accept any RADIUS certificate or auto-join open networks | `Clients` |
-| [**BLEAudit**](https://github.com/BegdeBekir/BLEAudit) | Passive BLE inventory: DFU mode, factory modules, locks, trackers | `Bluetooth` |
+| [**WiFiSurvey**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/WiFiSurvey) | Every AP and client in range — security, WPS, vendor, signal; one capture for the rest | `Survey` |
+| [**WiFiCrypto**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/WiFiCrypto) | Open / WEP / TKIP, PSK, PMF, WPA3 transition, SAE without H2E, Passpoint | `Encryption` |
+| [**EnterpriseWiFiAudit**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/EnterpriseWiFiAudit) | 802.1X: cleartext identities, weak EAP, the RADIUS certificate | `802.1X` |
+| [**RogueAPDetect**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/RogueAPDetect) | Evil twins, karma responders and unregistered APs announcing your SSIDs | `Rogue AP` |
+| [**WLANProfileAudit**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/WLANProfileAudit) | Client profiles that accept any RADIUS certificate or auto-join open networks | `Clients` |
+| [**BLEAudit**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/BLEAudit) | Passive BLE inventory: DFU mode, factory modules, locks, trackers | `Bluetooth` |
 
 <sub>**+ 7 more** — WPS, client probes, attack detection, policy compliance, baselines, coverage maps, incident timelines → [full list](https://github.com/BegdeBekir/PentestToolkit#wi-fi) · [usage guide with the steps left to other tools](https://github.com/BegdeBekir/PentestToolkit/blob/main/WIFI_USAGE.md)</sub>
 
@@ -246,15 +246,15 @@ SecOps panel & EDR/SOC pentest tracking dashboard.
 
 | Tool | What it does | Area |
 | :-- | :-- | :-- |
-| [**SubdomainHunt**](https://github.com/BegdeBekir/SubdomainHunt) | Subdomains from 8 keyless sources, AXFR / NSEC walking, brute force and permutations, wildcard-aware | `Recon` |
-| [**TakeoverCheck**](https://github.com/BegdeBekir/TakeoverCheck) | Subdomain and NS takeover: 50+ services, unregistered domains, dangling MX / SPF | `Recon` |
-| [**AssetDiscovery**](https://github.com/BegdeBekir/AssetDiscovery) | ASNs, prefixes, hosting provider per address, related domains from certificates | `Recon` |
-| [**URLHarvest**](https://github.com/BegdeBekir/URLHarvest) | Archived URLs: tokens in query strings, backups still online, API versions, parameters by class | `Recon` |
-| [**CloudBucketHunt**](https://github.com/BegdeBekir/CloudBucketHunt) | Public S3 / GCS / Azure buckets and the sensitive objects they list | `Cloud` |
-| [**CodeLeakHunt**](https://github.com/BegdeBekir/CodeLeakHunt) | The organisation's secrets in public GitHub code, masked | `Leaks` |
-| [**WebPosture**](https://github.com/BegdeBekir/WebPosture) | One graded row per site: TLS, HSTS, headers, cookies, CORS, Host header, verbose errors | `Web` |
-| [**ContentHunter**](https://github.com/BegdeBekir/ContentHunter) | .git / .env / dumps / backups / debug pages, secrets and endpoints in JavaScript | `Web` |
-| [**APIAuthz**](https://github.com/BegdeBekir/APIAuthz) | BOLA / IDOR, admin functions, forged JWTs, unauthenticated endpoints, data exposure | `API` |
+| [**SubdomainHunt**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/SubdomainHunt) | Subdomains from 8 keyless sources, AXFR / NSEC walking, brute force and permutations, wildcard-aware | `Recon` |
+| [**TakeoverCheck**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/TakeoverCheck) | Subdomain and NS takeover: 50+ services, unregistered domains, dangling MX / SPF | `Recon` |
+| [**AssetDiscovery**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/AssetDiscovery) | ASNs, prefixes, hosting provider per address, related domains from certificates | `Recon` |
+| [**URLHarvest**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/URLHarvest) | Archived URLs: tokens in query strings, backups still online, API versions, parameters by class | `Recon` |
+| [**CloudBucketHunt**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/CloudBucketHunt) | Public S3 / GCS / Azure buckets and the sensitive objects they list | `Cloud` |
+| [**CodeLeakHunt**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/CodeLeakHunt) | The organisation's secrets in public GitHub code, masked | `Leaks` |
+| [**WebPosture**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/WebPosture) | One graded row per site: TLS, HSTS, headers, cookies, CORS, Host header, verbose errors | `Web` |
+| [**ContentHunter**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/ContentHunter) | .git / .env / dumps / backups / debug pages, secrets and endpoints in JavaScript | `Web` |
+| [**APIAuthz**](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/APIAuthz) | BOLA / IDOR, admin functions, forged JWTs, unauthenticated endpoints, data exposure | `API` |
 
 <sub>→ [usage guide with the steps left to other tools](https://github.com/BegdeBekir/PentestToolkit/blob/main/WEB_USAGE.md) · combine with the Burp extensions above for the manual part</sub>
 
