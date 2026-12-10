@@ -204,14 +204,15 @@ SecOps panel & EDR/SOC pentest tracking dashboard.
 <sub>Read-only Python tools, one repository each: one job per tool, one JSON format chained with <code>--from</code>, findings with severity, evidence and remediation. Detection only — no exploitation, relaying, poisoning, cracking or brute force. Every repo has tests, CI and a v1.0.0 wheel; tested against a Samba AD / service lab and Windows 11.</sub>
 
 <p>
-  <a href="https://github.com/BegdeBekir/PentestToolkit"><img src="https://img.shields.io/badge/Hub-PentestToolkit_·_83_tools-E63946?style=for-the-badge&logo=github&logoColor=white" alt="PentestToolkit hub" /></a>
+  <a href="https://github.com/BegdeBekir/PentestToolkit"><img src="https://img.shields.io/badge/Hub-PentestToolkit_·_92_tools-E63946?style=for-the-badge&logo=github&logoColor=white" alt="PentestToolkit hub" /></a>
   <a href="https://github.com/BegdeBekir/PentestToolkit/blob/main/INTERNAL_PENTEST_USAGE.md"><img src="https://img.shields.io/badge/Guide-Internal_pentest_usage-7C3AED?style=for-the-badge&logo=bookstack&logoColor=white" alt="Internal pentest usage" /></a>
   <a href="https://github.com/BegdeBekir/PentestToolkit/blob/main/WIFI_USAGE.md"><img src="https://img.shields.io/badge/Guide-Wi--Fi_usage-0A66C2?style=for-the-badge&logo=wifi&logoColor=white" alt="Wi-Fi usage" /></a>
+  <a href="https://github.com/BegdeBekir/PentestToolkit/blob/main/WEB_USAGE.md"><img src="https://img.shields.io/badge/Guide-Recon_%26_web_usage-2E7D32?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Recon & web usage" /></a>
 </p>
 
 | Tool | What it does | Area |
 | :-- | :-- | :-- |
-| [**PentestRunner**](https://github.com/BegdeBekir/PentestRunner) | Runs the whole toolkit in pentest order with one command | `Orchestration` |
+| [**PentestRunner**](https://github.com/BegdeBekir/PentestRunner) | Runs the whole toolkit in pentest order with one command — internal, Wi-Fi, recon and web | `Orchestration` |
 | [**FindingsCorrelate**](https://github.com/BegdeBekir/FindingsCorrelate) | Turns all findings into attack chains and per-host risk scores | `Correlation` |
 | [**ADCSAudit**](https://github.com/BegdeBekir/ADCSAudit) | AD CS templates and CA settings — ESC1 to ESC16 | `AD` |
 | [**ACLAudit**](https://github.com/BegdeBekir/ACLAudit) | Dangerous AD permissions: DCSync, GenericAll, WriteDACL, owners | `AD` |
@@ -238,6 +239,24 @@ SecOps panel & EDR/SOC pentest tracking dashboard.
 | [**BLEAudit**](https://github.com/BegdeBekir/BLEAudit) | Passive BLE inventory: DFU mode, factory modules, locks, trackers | `Bluetooth` |
 
 <sub>**+ 7 more** — WPS, client probes, attack detection, policy compliance, baselines, coverage maps, incident timelines → [full list](https://github.com/BegdeBekir/PentestToolkit#wi-fi) · [usage guide with the steps left to other tools](https://github.com/BegdeBekir/PentestToolkit/blob/main/WIFI_USAGE.md)</sub>
+
+### 🌐 External recon & web application toolkit
+
+<sub>Same format, outside in: subdomains, takeovers, leaks on the internet, web posture, exposed content and API authorisation. GET-only by default with soft-404 calibration and rate limits; nothing is claimed or exploited, write tests are opt-in, and every secret found is masked. Tested in a web lab with CoreDNS zones, fake S3 / GCS / Azure storage, OWASP Juice Shop, VAmPI and DVWA.</sub>
+
+| Tool | What it does | Area |
+| :-- | :-- | :-- |
+| [**SubdomainHunt**](https://github.com/BegdeBekir/SubdomainHunt) | Subdomains from 8 keyless sources, AXFR / NSEC walking, brute force and permutations, wildcard-aware | `Recon` |
+| [**TakeoverCheck**](https://github.com/BegdeBekir/TakeoverCheck) | Subdomain and NS takeover: 50+ services, unregistered domains, dangling MX / SPF | `Recon` |
+| [**AssetDiscovery**](https://github.com/BegdeBekir/AssetDiscovery) | ASNs, prefixes, hosting provider per address, related domains from certificates | `Recon` |
+| [**URLHarvest**](https://github.com/BegdeBekir/URLHarvest) | Archived URLs: tokens in query strings, backups still online, API versions, parameters by class | `Recon` |
+| [**CloudBucketHunt**](https://github.com/BegdeBekir/CloudBucketHunt) | Public S3 / GCS / Azure buckets and the sensitive objects they list | `Cloud` |
+| [**CodeLeakHunt**](https://github.com/BegdeBekir/CodeLeakHunt) | The organisation's secrets in public GitHub code, masked | `Leaks` |
+| [**WebPosture**](https://github.com/BegdeBekir/WebPosture) | One graded row per site: TLS, HSTS, headers, cookies, CORS, Host header, verbose errors | `Web` |
+| [**ContentHunter**](https://github.com/BegdeBekir/ContentHunter) | .git / .env / dumps / backups / debug pages, secrets and endpoints in JavaScript | `Web` |
+| [**APIAuthz**](https://github.com/BegdeBekir/APIAuthz) | BOLA / IDOR, admin functions, forged JWTs, unauthenticated endpoints, data exposure | `API` |
+
+<sub>→ [usage guide with the steps left to other tools](https://github.com/BegdeBekir/PentestToolkit/blob/main/WEB_USAGE.md) · combine with the Burp extensions above for the manual part</sub>
 
 ## ⚔️ Arsenal
 
