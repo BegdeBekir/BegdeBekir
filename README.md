@@ -170,32 +170,32 @@ SecOps panel & EDR/SOC pentest tracking dashboard.
 
 ### 🔥 Burp Suite extensions
 
-<sub>15 Java extensions built on the Montoya API. Each one plugs into Burp's Proxy, Scanner, context menu and its own tab, ships with self-tests and CI, and has a ready-to-load JAR in Releases.</sub>
+<sub>15 Java extensions built on the Montoya API. Each one does something no other extension in the BApp Store does — and proves its findings instead of guessing them. Self-tests, CI and a ready-to-load JAR in Releases.</sub>
 
-| Extension | What it finds | Area |
+| Extension | What it does | Area |
 | :-- | :-- | :-- |
-| [**AuthGuard**](https://github.com/BegdeBekir/AuthGuard) | Autorize-style IDOR / broken access control detection | `Access control` |
-| [**JWT-Forge**](https://github.com/BegdeBekir/JWT-Forge) | JWT editor, cracker and automatic JWT attack scanner | `Auth & tokens` |
-| [**OAuth-Auditor**](https://github.com/BegdeBekir/OAuth-Auditor) | OAuth 2.0 / OIDC misconfiguration and redirect_uri bypass tester | `Auth & tokens` |
-| [**SSRF-Hunter**](https://github.com/BegdeBekir/SSRF-Hunter) | Out-of-band SSRF & open-redirect detection with Collaborator | `Injection` |
-| [**RaceForge**](https://github.com/BegdeBekir/RaceForge) | Race condition / TOCTOU tester (single-packet attack) | `Logic` |
-| [**GraphQL-Auditor**](https://github.com/BegdeBekir/GraphQL-Auditor) | GraphQL security testing & schema explorer | `API` |
+| [**WriteProof**](https://github.com/BegdeBekir/WriteProof) | Verify broken access control on writes (POST/PUT/PATCH/DELETE) by reading the resource back | `Access control` |
+| [**SessionLifecycle**](https://github.com/BegdeBekir/SessionLifecycle) | Verify sessions/tokens die on logout, password change, expiry, fixation and refresh reuse | `Auth & tokens` |
+| [**GraphQL-AccessMatrix**](https://github.com/BegdeBekir/GraphQL-AccessMatrix) | Role-based access-control matrix for GraphQL operations, fields and Relay objects | `Access control` |
+| [**SSRF-Pivot**](https://github.com/BegdeBekir/SSRF-Pivot) | Map what a confirmed SSRF can reach and test whether its URL filter is consistent | `SSRF` |
+| [**RaceForge**](https://github.com/BegdeBekir/RaceForge) | Find race candidates, confirm races by state read-back, test attempt-limit bypass races | `Logic` |
+| [**ChunkHunter**](https://github.com/BegdeBekir/ChunkHunter) | Find and read the SPA JavaScript chunks your browser never loaded (webpack, Vite, Next.js) | `Discovery` |
 
 <details>
-<summary><b>+ 9 more extensions</b> — ForbiddenBreaker, ReflectScope, TemplateTrap, ParamPhantom, HeaderHavoc, CachePoison-Probe, SecretSweep, TakeoverWatch, UploadBreaker</summary>
+<summary><b>+ 9 more extensions</b> — PropertyScope, ScopeMatrix, ForbiddenMapper, InputTrail, ResetPoison, CacheKey-Mapper, UploadExposure, TemplateTrap, TakeoverWatch</summary>
 <br>
 
-| Extension | What it finds | Area |
+| Extension | What it does | Area |
 | :-- | :-- | :-- |
-| [**ForbiddenBreaker**](https://github.com/BegdeBekir/ForbiddenBreaker) | 401 / 403 access-restriction bypass tester | `Access control` |
-| [**ReflectScope**](https://github.com/BegdeBekir/ReflectScope) | Context-aware reflected input & XSS surface mapper | `Injection` |
+| [**PropertyScope**](https://github.com/BegdeBekir/PropertyScope) | Find over-exposed and mass-assignable JSON object properties (OWASP API3:2023) | `Access control` |
+| [**ScopeMatrix**](https://github.com/BegdeBekir/ScopeMatrix) | Test if an API enforces OAuth token scope, audience, client and expiry (token × endpoint) | `Auth & tokens` |
+| [**ForbiddenMapper**](https://github.com/BegdeBekir/ForbiddenMapper) | Map the content behind a 401/403 and find children where access control is not enforced | `Access control` |
+| [**InputTrail**](https://github.com/BegdeBekir/InputTrail) | Map where an input resurfaces across the app: stored XSS and CSV injection sinks | `Injection` |
+| [**ResetPoison**](https://github.com/BegdeBekir/ResetPoison) | Prove password-reset link poisoning with Burp Collaborator, one host input at a time | `Auth & tokens` |
+| [**CacheKey-Mapper**](https://github.com/BegdeBekir/CacheKey-Mapper) | Map what a web cache keys on: params, query, path case, slash, Host port, headers, TTL | `Caching` |
+| [**UploadExposure**](https://github.com/BegdeBekir/UploadExposure) | Audit stored uploads: access control, predictable names, headers, EXIF, signed URLs | `File upload` |
 | [**TemplateTrap**](https://github.com/BegdeBekir/TemplateTrap) | SSTI detection and template-engine fingerprinting | `Injection` |
-| [**ParamPhantom**](https://github.com/BegdeBekir/ParamPhantom) | Hidden parameter discovery & mass assignment | `Discovery` |
-| [**HeaderHavoc**](https://github.com/BegdeBekir/HeaderHavoc) | CORS misconfiguration & Host header injection scanner | `Misconfiguration` |
-| [**CachePoison-Probe**](https://github.com/BegdeBekir/CachePoison-Probe) | Web cache poisoning & web cache deception | `Misconfiguration` |
-| [**SecretSweep**](https://github.com/BegdeBekir/SecretSweep) | Secrets, API keys & endpoint discovery in responses | `Discovery` |
 | [**TakeoverWatch**](https://github.com/BegdeBekir/TakeoverWatch) | Subdomain takeover detection (CNAME + fingerprints) | `Recon` |
-| [**UploadBreaker**](https://github.com/BegdeBekir/UploadBreaker) | File upload restriction bypass & RCE confirmation | `Injection` |
 
 </details>
 
