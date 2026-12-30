@@ -122,6 +122,12 @@ thesis:     hybrid SAST + DAST verification of JWT implementations
 
 </details>
 
+## 🐞 CVEs
+
+| CVE | Product | Vulnerability | Severity | Fixed in |
+| :-- | :-- | :-- | :-- | :-- |
+| [**CVE-2026-159748**](https://www.cve.org/CVERecord?id=CVE-2026-159748) | Locatoraid Store Locator (WordPress plugin) | Unauthenticated SQL injection · [advisory](https://patchstack.com/database/wordpress/plugin/locatoraid/vulnerability/wordpress-locatoraid-store-locator-plugin-3-9-77-sql-injection-vulnerability) | `Critical 9.3` | 3.9.78 |
+
 ## 🚀 Featured work
 
 <table>
